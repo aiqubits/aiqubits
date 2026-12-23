@@ -14,7 +14,7 @@ I build **AI-native systems**, **agent runtimes**, and **future computing infras
 - [boxlite-ai/boxlite](https://github.com/boxlite-ai/boxlite) — `+4` merged-PR commits
 - [DioxusLabs/awesome-dioxus](https://github.com/DioxusLabs/awesome-dioxus) — `+1` merged-PR commit
 - [asterinas/asterinas](https://github.com/asterinas/asterinas) — `+4` merged-PR commits
-- [cloud-hypervisor/cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) — `+5` merged-PR commits
+- [cloud-hypervisor/cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) — `+6` merged-PR commits
 - [rust-vmm/rust-vmm](https://github.com/rust-vmm/rust-vmm) — `+4` merged-PR commits
 - [tokio-rs/axum](https://github.com/tokio-rs/axum) — `+5` merged-PR commits
 - [salvo-rs/salvo](https://github.com/salvo-rs/salvo) — `+2` merged-PR commits
@@ -23,7 +23,7 @@ I build **AI-native systems**, **agent runtimes**, and **future computing infras
 </details>
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/aiqubits/aiqubits@main/assets/profile-signal-e5bd8cce6150.svg">
-    <img src="./assets/profile-signal.svg?v=e5bd8cce6150" width="1200" alt="Diagram showing external projects ranked by all-time merged-PR commits above a contribution calendar traversed by Ferris.">
+  <a href="https://cdn.jsdelivr.net/gh/aiqubits/aiqubits@main/assets/profile-signal-e6df268a3338.svg">
+    <img src="./assets/profile-signal.svg?v=e6df268a3338" width="1200" alt="Diagram showing external projects ranked by all-time merged-PR commits above a contribution calendar traversed by Ferris.">
   </a>
 </p>
